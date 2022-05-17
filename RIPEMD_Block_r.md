@@ -6,13 +6,13 @@ public enum r
 
 ## Enumeration Cases
 
-### `right`
+### `left`
 
 ``` swift
 case left, right
 ```
 
-### `left`
+### `right`
 
 ``` swift
 case left, right

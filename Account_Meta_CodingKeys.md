@@ -10,6 +10,12 @@ enum CodingKeys: String, CodingKey
 
 ## Enumeration Cases
 
+### `signer`
+
+``` swift
+case pubkey, signer, writable
+```
+
 ### `pubkey`
 
 ``` swift
@@ -17,12 +23,6 @@ case pubkey, signer, writable
 ```
 
 ### `writable`
-
-``` swift
-case pubkey, signer, writable
-```
-
-### `signer`
 
 ``` swift
 case pubkey, signer, writable

@@ -6,13 +6,13 @@ public enum K
 
 ## Enumeration Cases
 
-### `left`
+### `right`
 
 ``` swift
 case left, right
 ```
 
-### `right`
+### `left`
 
 ``` swift
 case left, right
